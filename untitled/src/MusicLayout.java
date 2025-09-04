@@ -9,7 +9,7 @@ public class MusicLayout {
       JButton southButton=new JButton("Rap Music");
       JButton westButton=new JButton("Gospel Music");
       JButton eastButton=new JButton("Ballads Music");
-
+      MusicLayoutFrame.add(northLabel,BorderLayout.NORTH);
       MusicLayoutFrame.add(southButton,BorderLayout.SOUTH);
       MusicLayoutFrame.add(westButton,BorderLayout.WEST);
       MusicLayoutFrame.add(eastButton,BorderLayout.EAST);
